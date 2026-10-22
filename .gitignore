@@ -216,3 +216,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ablations files
+moe_K2_no128__pl0p002_fl0p0001_pi200000_fi20000/
+moe_K2_no256__pl0p002_fl0p0001_pi200000_fi20000/
+moe_K2_no384__pl0p002_fl0p0001_pi200000_fi20000/
+moe_K4_no128__pl0p002_fl0p0001_pi200000_fi20000/
+moe_K4_no256__pl0p002_fl0p0001_pi200000_fi20000/
+moe_K4_no384__pl0p002_fl0p0001_pi200000_fi20000/
+moe_K8_no128__pl0p002_fl0p0001_pi200000_fi20000/
+moe_K8_no256__pl0p002_fl0p0001_pi200000_fi20000/
+moe_K8_no384__pl0p002_fl0p0001_pi200000_fi20000/
+Main-CodeBase
