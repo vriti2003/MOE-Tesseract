@@ -1,16 +1,7 @@
-# Tesseract 5 Python Toolkit - Requirements
-# Tesseract 5.x must be installed separately (C++ engine + training tools)
-
-# Core inference
-pytesseract>=0.3.10
-Pillow>=9.0.0
-
-# Image preprocessing
-opencv-python>=4.5.0
-numpy>=1.21.0
-
-# Evaluation metrics
-editdistance>=0.6.0
-
-# Optional: for synthetic data generation visualization
-matplotlib>=3.5.0
+# Python 3.12 or newer. Tesseract is built by main-codebase/build_moe_tesseract.sh.
+pytesseract==0.3.13
+Pillow==13.0.0
+opencv-python==5.1.0.95
+numpy==2.5.5
+editdistance==0.8.1
+matplotlib==3.11.2
